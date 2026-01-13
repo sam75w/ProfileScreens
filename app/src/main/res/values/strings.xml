@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ProfileScreens</string>
+
+    <string name="profile_title">Profile Screen (ConstraintLayout)</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_home">Home</string>
+    <string name="cd_notifications">Notifications</string>
+    <string name="cd_settings">Settings</string>
+    <string name="cd_edit">Edit</string>
+    <string name="cd_avatar">Profile avatar</string>
+
+    <string name="profile_name">salam wesam</string>
+    <string name="profile_username">salam.wesam</string>
+
+    <string name="stats_posts">Posts</string>
+    <string name="stats_followers">Followers</string>
+    <string name="stats_following">Following</string>
+
+    <string name="stats_posts_value">128</string>
+    <string name="stats_followers_value">12.4k</string>
+    <string name="stats_following_value">356</string>
+
+    <string name="about_title">About</string>
+    <string name="about_text">UI/UX enthusiast. Android developer in progress. Building clean layouts with ConstraintLayout.</string>
+    <string name="location_text">Eskişehir, Turkey</string>
+
+</resources>
